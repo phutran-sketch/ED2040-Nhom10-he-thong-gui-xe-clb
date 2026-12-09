@@ -51,8 +51,7 @@
 - **Thư mục gốc và danh sách tệp:** https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/tree/main
 - **README:** https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/blob/main/README.md
 - **Báo cáo tiến độ:** https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/blob/main/BAO_CAO_TIEN_DO_PROJECT.md
-
-**Lưu ý:** UID mẫu `CLB001` được khởi tạo tự động khi chương trình tạo cơ sở dữ liệu. Tệp `parking.db` phát sinh khi chạy ứng dụng, không phải tệp dữ liệu mẫu được lưu sẵn trên GitHub. Giảng viên có thể mở Repository để xem các tệp mã nguồn hiện có.
+- **Tệp minh chứng Project:** https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/blob/main/MINH_CHUNG_PROJECT.md
 
 ## VI. Khó khăn, vướng mắc cần hỗ trợ
 
