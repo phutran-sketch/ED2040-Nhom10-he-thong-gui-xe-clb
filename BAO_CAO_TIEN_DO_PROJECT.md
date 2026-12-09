@@ -10,7 +10,7 @@
 | 2 | Vi Văn Khương | 202511906 |
 | 3 | Ngô Anh Tú | 202511946 |
 
-**GitHub Repository:** https://github.com/phutran-sketch/he--thong-gui-xe-clb
+**GitHub Repository:** https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb
 
 ## II. Tỷ lệ hoàn thành và chức năng đã triển khai
 
@@ -38,33 +38,41 @@
 | Hạng mục | Tình trạng |
 |---|---|
 | Mã nguồn và chức năng chính | Đã hoàn thiện các chức năng chính |
-| README | Đã cập nhật |
-| requirements.txt | Đã có trong bộ mã nguồn ZIP được cung cấp |
-| Dữ liệu mẫu | Có UID mẫu phục vụ chạy thử |
-| Báo cáo PDF | Đã hoàn thành |
-| Slide bảo vệ | Đã hoàn thành |
+| README | Đã cập nhật đường dẫn kiểm tra |
+| Dữ liệu mẫu | Có UID mẫu được khởi tạo khi chạy chương trình |
+| Báo cáo PDF | Nhóm xác nhận đã hoàn thành |
+| Slide bảo vệ | Nhóm xác nhận đã hoàn thành |
 | Báo cáo sử dụng AI | Chưa có thông tin xác nhận |
 | Minh chứng đóng góp GitHub của từng thành viên | Cần rà soát lịch sử commit/PR |
 
-## V. Khó khăn, vướng mắc cần hỗ trợ
+## V. Đường dẫn sản phẩm để giảng viên kiểm tra
+
+- **Repository:** https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb
+- **Thư mục gốc và danh sách tệp:** https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/tree/main
+- **README:** https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/blob/main/README.md
+- **Báo cáo tiến độ:** https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/blob/main/BAO_CAO_TIEN_DO_PROJECT.md
+
+**Lưu ý:** UID mẫu `CLB001` được khởi tạo tự động khi chương trình tạo cơ sở dữ liệu. Tệp `parking.db` phát sinh khi chạy ứng dụng, không phải tệp dữ liệu mẫu được lưu sẵn trên GitHub. Giảng viên có thể mở Repository để xem các tệp mã nguồn hiện có.
+
+## VI. Khó khăn, vướng mắc cần hỗ trợ
 
 - Tiếp tục rà soát tính ổn định và khả năng tương thích với đầu đọc thẻ thực tế.
 - Kiểm tra các tình huống phát sinh trong quá trình trình diễn.
 - Chuẩn bị nội dung thuyết trình và câu trả lời phản biện.
 - Hoàn thiện hoặc xác nhận các minh chứng hồ sơ còn thiếu nếu giảng viên yêu cầu.
 
-## VI. Mức độ sẵn sàng bảo vệ
+## VII. Mức độ sẵn sàng bảo vệ
 
 **🟢 SẴN SÀNG**
 
-Theo đánh giá của nhóm, Project đã hoàn thành trên 90%, các chức năng chính đã được triển khai và chạy thử. Báo cáo PDF và slide bảo vệ đã hoàn thành. Nhóm sẵn sàng tham gia bảo vệ theo lịch của giảng viên.
+Theo đánh giá của nhóm, Project đã hoàn thành trên 90%, các chức năng chính đã được triển khai và chạy thử. Báo cáo PDF và slide bảo vệ đã hoàn thành theo xác nhận của nhóm. Nhóm sẵn sàng tham gia bảo vệ theo lịch của giảng viên.
 
-## VII. Thời gian dự kiến
+## VIII. Thời gian dự kiến
 
 - **Thời điểm dự kiến hoàn thành:** Chưa xác định ngày cụ thể.
 - **Khung thời gian có thể tham gia bảo vệ:** Linh hoạt theo lịch sắp xếp của giảng viên.
 
-## VIII. Cam kết
+## IX. Cam kết
 
 Nhóm cam kết báo cáo phản ánh tình hình thực tế tại thời điểm cập nhật. Các nội dung chưa có thông tin xác nhận được ghi rõ để nhóm tiếp tục rà soát, không mặc định là đã hoàn thành.
 
