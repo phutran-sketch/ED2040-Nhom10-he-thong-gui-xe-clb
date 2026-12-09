@@ -61,6 +61,7 @@ Cơ sở dữ liệu SQLite `parking.db` được tạo tự động cạnh tệ
 | Mã nguồn và các tệp trong dự án | [Duyệt các tệp trong Repository](https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/tree/main) |
 | README – hướng dẫn và thông tin dự án | [README.md](https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/blob/main/README.md) |
 | Báo cáo tiến độ | [BAO_CAO_TIEN_DO_PROJECT.md](https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/blob/main/BAO_CAO_TIEN_DO_PROJECT.md) |
+| Minh chứng project: chức năng, kiểm thử, phân công và lịch sử commit | [MINH_CHUNG_PROJECT.md](https://github.com/phutran-sketch/ED2040-Nhom10-he-thong-gui-xe-clb/blob/main/MINH_CHUNG_PROJECT.md) |
 
 **Lưu ý về dữ liệu mẫu:** UID `CLB001` được khởi tạo tự động trong quá trình tạo cơ sở dữ liệu. Tệp `parking.db` được sinh ra khi chạy chương trình; không phải tệp dữ liệu mẫu đã được lưu sẵn trong Repository.
 
